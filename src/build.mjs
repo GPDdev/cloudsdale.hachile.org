@@ -17,7 +17,6 @@ const paths = {
   book:"M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14",
   copy:"M10 9h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2ZM4 15H3V5a2 2 0 0 1 2-2h10v1",
   search:"M17 17l5 5m-3-11a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z",
-  fly:"m2 11 20-8-7 18-4-7-9-3Zm9 3L22 3",
   compass:"M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Zm-5-5-7 3-3 7 7-3Z",
 };
 const icon = name => `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"/></svg>`;
@@ -59,11 +58,10 @@ function landing(w, path) {
   <section class="friends wrap" id="friends">
     <div><h2>${icon("heart")}${w.friends}</h2>
     <p>${w.bio}</p>
-    <div class="social"><a href="https://t.me/skybluepega">Telegram</a><a href="https://discord.gg/R6hDRQgZ">Discord</a><a href="https://fimtale.net/u/PegasusBluie">Fimtale</a></div></div>
+    <div class="social"><a href="https://discord.gg/R6hDRQgZ">Discord</a><a href="https://fimtale.net/u/PegasusBluie">Fimtale</a></div></div>
     <div class="friend-links">
       <a href="https://blog.cuteleaf.cn/">${icon("star")}${w.friendBlog}${icon("right")}</a>
       <a href="https://docs-firefly.cuteleaf.cn/">${icon("book")}Firefly Docs${icon("right")}</a>
-      <a href="https://t.me/skybluepega">${icon("fly")}${w.invite}${icon("right")}</a>
     </div>
   </section>`;
 }
